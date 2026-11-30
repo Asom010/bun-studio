@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" width="720" height="620" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FDF8F0"/>
+      <stop offset="0.55" stop-color="#F6EAD9"/>
+      <stop offset="1" stop-color="#E9D5BB"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9A681"/>
+      <stop offset="1" stop-color="#A9815C"/>
+    </linearGradient>
+    <linearGradient id="saucer" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.6" stop-color="#F7EDDF"/>
+      <stop offset="1" stop-color="#DFC9AC"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.5" stop-color="#F3E6D4"/>
+      <stop offset="1" stop-color="#D7BE9E"/>
+    </linearGradient>
+    <radialGradient id="coffee" cx="42%" cy="34%" r="74%">
+      <stop offset="0" stop-color="#A8734B"/>
+      <stop offset="0.55" stop-color="#72472C"/>
+      <stop offset="1" stop-color="#3B2416"/>
+    </radialGradient>
+    <linearGradient id="bean" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8A5C3D"/>
+      <stop offset="1" stop-color="#3A2316"/>
+    </linearGradient>
+    <filter id="blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <pattern id="grain" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="3" r="0.9" fill="#B1906E" opacity="0.26"/>
+      <circle cx="11" cy="12" r="0.7" fill="#B1906E" opacity="0.2"/>
+    </pattern>
+    <g id="coffeeBean">
+      <ellipse rx="23" ry="14" fill="url(#bean)"/>
+      <path d="M-16-1c6-7 15-8 23-4 5 3 8 5 10 1" fill="none" stroke="#E8CBA6" stroke-width="2" stroke-linecap="round" opacity="0.82"/>
+      <ellipse cx="-6" cy="-5" rx="7" ry="2.4" fill="#B98B63" opacity="0.35"/>
+    </g>
+  </defs>
+
+  <rect width="720" height="620" rx="34" fill="url(#bg)"/>
+  <rect width="720" height="620" rx="34" fill="url(#grain)"/>
+
+  <!-- arched backdrop -->
+  <path d="M72 420V236a288 288 0 0 1 576 0v184Z" fill="#EEDCC4" opacity="0.62"/>
+  <path d="M112 420V238a248 248 0 0 1 496 0v182" fill="none" stroke="#D8BD9C" stroke-width="2" stroke-dasharray="3 10" opacity="0.9"/>
+  <circle cx="360" cy="288" r="216" fill="none" stroke="#E2C9A9" stroke-width="1.6" opacity="0.75"/>
+
+  <!-- table surface -->
+  <path d="M0 446c146-28 574-28 720 0v174H0Z" fill="url(#wood)"/>
+  <path d="M0 446c146-28 574-28 720 0" fill="none" stroke="#E7D2B6" stroke-width="3" opacity="0.8"/>
+  <g stroke="#8E6949" stroke-width="1.4" opacity="0.24">
+    <path d="M0 492c150-20 570-20 720 0M0 538c150-18 570-18 720 0M0 584c150-16 570-16 720 0"/>
+  </g>
+
+  <!-- soft grounding shadows -->
+  <ellipse cx="360" cy="466" rx="202" ry="26" fill="#4A2E1C" opacity="0.24" filter="url(#blur)"/>
+  <ellipse cx="360" cy="392" rx="150" ry="20" fill="#4A2E1C" opacity="0.16" filter="url(#soft)"/>
+
+  <!-- saucer -->
+  <ellipse cx="360" cy="372" rx="216" ry="150" fill="url(#saucer)" stroke="#D4B994" stroke-width="3"/>
+  <ellipse cx="360" cy="366" rx="188" ry="126" fill="none" stroke="#CFAF8B" stroke-width="2" opacity="0.75"/>
+  <ellipse cx="360" cy="366" rx="166" ry="110" fill="#EFDFC9" opacity="0.55"/>
+  <path d="M170 330c22-46 76-78 134-84" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.75"/>
+
+  <!-- handle -->
+  <circle cx="524" cy="310" r="60" fill="none" stroke="#D9C0A1" stroke-width="32"/>
+  <circle cx="524" cy="310" r="60" fill="none" stroke="#FFFFFF" stroke-width="13" opacity="0.68"/>
+  <circle cx="524" cy="310" r="60" fill="none" stroke="#B99A77" stroke-width="2" opacity="0.8"/>
+
+  <!-- cup -->
+  <circle cx="360" cy="300" r="168" fill="url(#rim)" stroke="#D1B694" stroke-width="3"/>
+  <circle cx="360" cy="300" r="150" fill="#E3CFB3" opacity="0.7"/>
+  <circle cx="360" cy="300" r="136" fill="url(#coffee)"/>
+  <circle cx="360" cy="300" r="136" fill="none" stroke="#C89367" stroke-width="2.5" opacity="0.6"/>
+  <path d="M250 244c30-34 76-52 120-52" fill="none" stroke="#DDB48A" stroke-width="6" stroke-linecap="round" opacity="0.35"/>
+
+  <!-- crema swirls -->
+  <g fill="none" stroke="#E2B98D" stroke-linecap="round" opacity="0.35">
+    <path d="M254 316c26 46 78 76 128 78" stroke-width="3"/>
+    <path d="M466 282c-14 48-46 86-88 106" stroke-width="2.5"/>
+    <path d="M300 206c40-18 88-16 126 8" stroke-width="2"/>
+  </g>
+
+  <!-- latte art rosetta -->
+  <g fill="#F8EDDA">
+    <path d="M360 190c-17 17-22 35 0 55 22-20 17-38 0-55Z"/>
+    <path d="M360 238c-24-11-43-4-54 14 18 12 38 10 54-2Z"/>
+    <path d="M360 238c24-11 43-4 54 14-18 12-38 10-54-2Z"/>
+    <path d="M360 264c-31-10-54 0-66 21 22 12 46 9 66-5Z"/>
+    <path d="M360 264c31-10 54 0 66 21-22 12-46 9-66-5Z"/>
+    <path d="M360 294c-38-9-64 3-77 27 26 13 53 9 77-7Z"/>
+    <path d="M360 294c38-9 64 3 77 27-26 13-53 9-77-7Z"/>
+    <path d="M360 326c-44-7-72 8-84 35 29 13 58 8 84-11Z"/>
+    <path d="M360 326c44-7 72 8 84 35-29 13-58 8-84-11Z"/>
+    <path d="M360 360c-46-4-70 14-78 40 27 10 53 5 78-15Z"/>
+    <path d="M360 360c46-4 70 14 78 40-27 10-53 5-78-15Z"/>
+  </g>
+  <path d="M360 202v186" stroke="#C08A5E" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+  <g stroke="#B77B4E" stroke-width="1.8" stroke-linecap="round" opacity="0.45">
+    <path d="M322 258l38 18M398 258l-38 18M306 292l54 18M414 292l-54 18M292 330l68 16M428 330l-68 16"/>
+  </g>
+
+  <!-- steam -->
+  <g fill="none" stroke="#C4A17D" stroke-width="3.2" stroke-linecap="round" opacity="0.78">
+    <path d="M300 116c-16-20 14-27 0-50"/>
+    <path d="M360 100c-16-20 14-27 0-50"/>
+    <path d="M420 116c-16-20 14-27 0-50"/>
+  </g>
+  <g fill="none" stroke="#D9BC99" stroke-width="1.6" stroke-linecap="round" opacity="0.55">
+    <path d="M330 128c-9-12 8-17 0-31"/>
+    <path d="M390 128c-9-12 8-17 0-31"/>
+  </g>
+
+  <!-- beans on table -->
+  <use href="#coffeeBean" transform="translate(96 492) rotate(-24) scale(1.05)"/>
+  <use href="#coffeeBean" transform="translate(156 552) rotate(20) scale(0.86)"/>
+  <use href="#coffeeBean" transform="translate(604 486) rotate(34) scale(0.98)"/>
+  <use href="#coffeeBean" transform="translate(650 548) rotate(-12) scale(0.72)"/>
+  <use href="#coffeeBean" transform="translate(500 566) rotate(52) scale(0.62)"/>
+  <use href="#coffeeBean" transform="translate(86 168) rotate(48) scale(0.58)" opacity="0.75"/>
+  <use href="#coffeeBean" transform="translate(628 170) rotate(-18) scale(0.66)" opacity="0.75"/>
+
+  <!-- botanical sprig -->
+  <g stroke="#8E6A48" stroke-width="2.2" fill="none" stroke-linecap="round" opacity="0.85">
+    <path d="M108 420c30 26 53 58 66 94"/>
+    <path d="M128 422c-3-19 5-32 19-39 4 17-3 30-19 39Z" fill="#C6A57E"/>
+    <path d="M151 445c4-18 16-28 31-30-1 17-13 27-31 30Z" fill="#D6B992"/>
+    <path d="M166 474c8-15 21-21 36-18-6 16-19 22-36 18Z" fill="#C6A57E"/>
+  </g>
+
+  <!-- fine accents -->
+  <circle cx="592" cy="412" r="6" fill="#B77B4E" opacity="0.5"/>
+  <circle cx="616" cy="388" r="3.5" fill="#B77B4E" opacity="0.4"/>
+  <circle cx="566" cy="440" r="3" fill="#B77B4E" opacity="0.4"/>
+</svg>

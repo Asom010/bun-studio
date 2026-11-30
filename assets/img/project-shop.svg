@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FCF3E7"/>
+      <stop offset="1" stop-color="#EBD8BE"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDF7"/>
+      <stop offset="1" stop-color="#F0E1CD"/>
+    </linearGradient>
+    <linearGradient id="street" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D2B492"/>
+      <stop offset="1" stop-color="#B18D67"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAD9C2"/>
+      <stop offset="0.5" stop-color="#C9A681"/>
+      <stop offset="1" stop-color="#8C6646"/>
+    </linearGradient>
+    <linearGradient id="lamp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6D9A8" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#F6D9A8" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <pattern id="tile" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0v28" fill="none" stroke="#B08C65" stroke-width="1" opacity="0.28"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="600" rx="30" fill="url(#bg)"/>
+  <circle cx="660" cy="118" r="104" fill="#E5CDB0" opacity="0.55"/>
+  <path d="M0 470c180-16 620-16 800 0v130H0Z" fill="url(#street)"/>
+  <rect y="470" width="800" height="130" fill="url(#tile)"/>
+
+  <!-- storefront body -->
+  <rect x="118" y="150" width="564" height="330" rx="14" fill="url(#wall)" stroke="#D3BA9B" stroke-width="2"/>
+  <rect x="118" y="150" width="564" height="34" rx="8" fill="#68442E"/>
+  <g fill="#D2A272" opacity="0.85">
+    <circle cx="150" cy="167" r="4"/><circle cx="650" cy="167" r="4"/>
+  </g>
+
+  <!-- glow from inside -->
+  <path d="M170 214h460v266H170Z" fill="url(#lamp)" opacity="0.55"/>
+
+  <!-- awning -->
+  <path d="M96 112h608v70H96Z" fill="#FBF3E7"/>
+  <g fill="#B77B4E">
+    <path d="M96 112h76v70H96zM248 112h76v70h-76zM400 112h76v70h-76zM552 112h76v70h-76zM704 112h76v70h-76z"/>
+  </g>
+  <path d="M96 182c19 24 38 24 57 0 19 24 38 24 57 0 19 24 38 24 57 0 19 24 38 24 57 0 19 24 38 24 57 0 19 24 38 24 57 0 19 24 38 24 57 0 19 24 38 24 57 0 19 24 38 24 57 0 19 24 38 24 57 0 19 24 38 24 57 0" fill="#F6EADA" stroke="#A56F45" stroke-width="2"/>
+  <rect x="96" y="112" width="608" height="70" fill="none" stroke="#A56F45" stroke-width="2"/>
+
+  <!-- hanging sign -->
+  <path d="M400 182v34" stroke="#68442E" stroke-width="4"/>
+  <circle cx="400" cy="236" r="34" fill="#2A1D16" stroke="#D2A272" stroke-width="3"/>
+  <ellipse cx="400" cy="236" rx="16" ry="11" fill="#D2A272"/>
+  <path d="M392 228c-5 7-5 13 3 17" fill="none" stroke="#2A1D16" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- left window with interior -->
+  <rect x="156" y="216" width="200" height="216" rx="10" fill="url(#glass)" stroke="#C7A984" stroke-width="3"/>
+  <path d="M256 216v216M156 324h200" stroke="#FFF6E8" stroke-width="7"/>
+  <path d="M170 238l58-14M278 238l62-16M176 352l50-18M286 350l54-20" stroke="#FFF8EC" stroke-width="3" opacity="0.5" stroke-linecap="round"/>
+  <g transform="translate(186 270)">
+    <rect x="0" y="20" width="64" height="44" rx="6" fill="#4A3123"/>
+    <rect x="8" y="8" width="48" height="18" rx="5" fill="#D2A272"/>
+    <path d="M20 30h24M20 40h24" stroke="#F3E3CE" stroke-width="3" stroke-linecap="round"/>
+    <path d="M32 8V0" stroke="#4A3123" stroke-width="3"/>
+  </g>
+  <g transform="translate(276 268)">
+    <rect x="0" y="0" width="58" height="68" rx="4" fill="#6B4229" opacity="0.85"/>
+    <path d="M6 16h46M6 34h46M6 52h46" stroke="#D2A272" stroke-width="3" opacity="0.7"/>
+  </g>
+
+  <!-- door -->
+  <rect x="370" y="216" width="120" height="264" rx="10" fill="#FBF4E8" stroke="#C7A984" stroke-width="3"/>
+  <rect x="382" y="228" width="96" height="122" rx="6" fill="url(#glass)" opacity="0.9"/>
+  <path d="M430 228v122M382 289h96" stroke="#FFF6E8" stroke-width="5"/>
+  <circle cx="474" cy="386" r="6" fill="#8C5A35"/>
+  <rect x="382" y="370" width="96" height="6" rx="3" fill="#D2A272" opacity="0.7"/>
+
+  <!-- right window -->
+  <rect x="504" y="216" width="140" height="216" rx="10" fill="url(#glass)" stroke="#C7A984" stroke-width="3"/>
+  <path d="M574 216v216" stroke="#FFF6E8" stroke-width="6"/>
+  <path d="M516 240l52-14M588 246l44-14M520 356l44-18M590 354l42-20" stroke="#FFF8EC" stroke-width="3" opacity="0.5" stroke-linecap="round"/>
+  <g transform="translate(522 288)">
+    <path d="M0 16h44l-5 44H5Z" fill="#FBF3E7"/>
+    <ellipse cx="22" cy="16" rx="22" ry="6" fill="#8C5A35"/>
+    <path d="M44 24c10-2 14 4 12 11-2 5-7 7-12 6" fill="none" stroke="#E8D4BB" stroke-width="4"/>
+  </g>
+
+  <!-- pendant lamps -->
+  <g fill="#D2A272">
+    <path d="M196 150v26l-12 18h24l-12-18Z"/>
+    <path d="M606 150v26l-12 18h24l-12-18Z"/>
+  </g>
+
+  <!-- outdoor table and cup -->
+  <ellipse cx="636" cy="510" rx="70" ry="12" fill="#4A3123" opacity="0.18" filter="url(#shadow)"/>
+  <rect x="628" y="470" width="16" height="48" rx="5" fill="#68442E"/>
+  <ellipse cx="636" cy="468" rx="62" ry="14" fill="#D2A272" stroke="#A56F45" stroke-width="2"/>
+  <g transform="translate(636 444)">
+    <path d="M-20-4h40l-5 30c-1 4-4 6-8 6h-14c-4 0-7-2-8-6l-5-30Z" fill="#FDF7EC" stroke="#D3BEA3" stroke-width="2"/>
+    <ellipse cy="-4" rx="20" ry="6" fill="#FDF7EC" stroke="#D3BEA3" stroke-width="2"/>
+    <ellipse cy="-4" rx="14" ry="3.5" fill="#6B4229"/>
+    <path d="M20 2c9-1 12 3 10 8-2 4-6 6-10 5" fill="none" stroke="#D3BEA3" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g fill="none" stroke="#B9916B" stroke-width="2.6" stroke-linecap="round" opacity="0.8">
+    <path d="M628 424c-9-12 7-17 0-29"/>
+    <path d="M644 424c-9-12 7-17 0-29"/>
+  </g>
+
+  <!-- plant -->
+  <g transform="translate(94 448)">
+    <path d="M0 30h44l-6 52H6Z" fill="#B77B4E" stroke="#8C5A35" stroke-width="2"/>
+    <g stroke="#8E6A48" stroke-width="2.2" fill="none" stroke-linecap="round">
+      <path d="M22 30C10 4 12-16 22-34"/>
+      <path d="M22 30c14-22 30-30 44-26"/>
+      <path d="M22 30C8 14-8 10-18 18"/>
+    </g>
+    <g fill="#7B8F5B">
+      <ellipse cx="12" cy="-6" rx="8" ry="14" transform="rotate(-28 12 -6)"/>
+      <ellipse cx="28" cy="-18" rx="8" ry="14" transform="rotate(24 28 -18)"/>
+      <ellipse cx="54" cy="-2" rx="8" ry="14" transform="rotate(42 54 -2)"/>
+      <ellipse cx="-8" cy="16" rx="8" ry="13" transform="rotate(-36 -8 16)"/>
+    </g>
+  </g>
+
+  <!-- paving accents -->
+  <g stroke="#8E6A48" stroke-width="1.4" opacity="0.22">
+    <path d="M0 520h800M0 564h800M180 470v130M420 480v120M660 480v120"/>
+  </g>
+</svg>
